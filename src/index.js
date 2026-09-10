@@ -9,10 +9,10 @@
 
 const TO = ["hello@da-blueprint.com", "jahleel_murray@da-blueprint.com"];
 const BCC = ["jkhari14@gmail.com"];
-const FROM = { email: "hello@da-blueprint.com", name: "DA Blueprint Technologies" };
+const FROM = { email: "hello@da-blueprint.com", name: "D.A. BluePrint Technologies" };
 
 const CALENDLY_URL = "https://calendly.com/jahleel_murray-da-blueprint/product-consultation";
-const CONFIRM_SUBJECT = "Thank You for Contacting DA Blueprint Technologies — Next Steps!";
+const CONFIRM_SUBJECT = "Thank You for Contacting D.A. BluePrint Technologies — Next Steps!";
 
 const INQUIRY_LABELS = {
   consultation: "Schedule a Consultation",
@@ -177,7 +177,7 @@ function confirmationBody({ firstName, inquiryLabel, hasLogo }) {
   const name = escapeHtml(firstName) || "there";
   const inquiry = escapeHtml(inquiryLabel);
   const logoImg = hasLogo
-    ? `<img src="cid:logo" width="120" height="120" alt="DA Blueprint Technologies" style="display:block;border:0;border-radius:16px;outline:none;text-decoration:none;">`
+    ? `<img src="cid:logo" width="120" height="120" alt="D.A. BluePrint Technologies" style="display:block;border:0;border-radius:16px;outline:none;text-decoration:none;">`
     : "";
 
   const html = `<!DOCTYPE html>
@@ -196,7 +196,7 @@ function confirmationBody({ firstName, inquiryLabel, hasLogo }) {
           </h1>
 
           <p style="margin:0 0 22px;color:#c7d3dd;font-size:15px;line-height:1.7;text-align:center;font-family:'Inter',Arial,Helvetica,sans-serif;">
-            We've received your inquiry and a member of our team will follow up with you shortly. We're looking forward to showing you how DA Blueprint supports your filing workflows.
+            We've received your inquiry and a member of our team will follow up with you shortly. We're looking forward to showing you how D.A. BluePrint supports your filing workflows.
           </p>
 
           <table role="presentation" align="center" cellpadding="0" cellspacing="0" border="0" style="margin:0 auto 28px;">
@@ -225,7 +225,7 @@ function confirmationBody({ firstName, inquiryLabel, hasLogo }) {
             &middot; <a href="tel:3369906429" style="color:#7fb7d8;text-decoration:none;">(336) 990-6429</a>
           </p>
           <p style="margin:16px 0 0;color:#5f7488;font-size:12px;text-align:center;font-family:'Inter',Arial,Helvetica,sans-serif;">
-            DA Blueprint Technologies &middot; New York City
+            D.A. BluePrint Technologies &middot; New York City
           </p>
 
         </td></tr>
@@ -236,11 +236,11 @@ function confirmationBody({ firstName, inquiryLabel, hasLogo }) {
 </html>`;
 
   const text =
-    `Thank you for contacting DA Blueprint Technologies, ${firstName || "there"}.\n\n` +
+    `Thank you for contacting D.A. BluePrint Technologies, ${firstName || "there"}.\n\n` +
     `We've received your inquiry (${inquiryLabel}) and a member of our team will follow up with you shortly.\n\n` +
     `Want to move things forward now? Schedule a product consultation:\n${CALENDLY_URL}\n\n` +
     `Questions? Reply to this email or reach us at hello@da-blueprint.com or (336) 990-6429.\n\n` +
-    `— DA Blueprint Technologies\nNew York City`;
+    `— D.A. BluePrint Technologies\nNew York City`;
 
   return { html, text };
 }
