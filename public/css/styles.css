@@ -562,6 +562,12 @@ p {
 .section.card-grid > .eyebrow,
 .section.card-grid > h2 { grid-column: 1 / -1; }
 
+.card-grid__intro,
+.card-grid__actions { grid-column: 1 / -1; }
+
+.card-grid__intro { max-width: 760px; margin-bottom: 20px; font-size: 18px; }
+.card-grid__actions { margin-top: 12px; }
+
 .product-card,
 .glass-card,
 .diagram-card,
@@ -1403,4 +1409,10 @@ blockquote:hover,
   }
   .menu-btn { display: block; }
   .site-header { grid-template-columns: 1fr auto auto; }
+}
+
+/* The name, "Open DOBly" and "Menu" do not fit side by side on a phone: keep the logo and both buttons. */
+@media (max-width: 600px) {
+  .site-header { gap: 12px; }
+  .brand div { display: none; }
 }
